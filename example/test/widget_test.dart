@@ -1,27 +1,33 @@
-// This is a basic Flutter widget test.
-//
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility in the flutter_test package. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
-
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:uiflow/uiflow.dart';
 
 import 'package:uiflow_example/main.dart';
 
 void main() {
-  testWidgets('Verify Platform version', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
+  testWidgets('Showcase renders its tabs and the widgets tab', (
+    WidgetTester tester,
+  ) async {
     await tester.pumpWidget(const MyApp());
 
-    // Verify that platform version is retrieved.
-    expect(
-      find.byWidgetPredicate(
-        (Widget widget) =>
-            widget is Text && widget.data!.startsWith('Running on:'),
-      ),
-      findsOneWidget,
-    );
+    expect(find.text('uiflow Components Showcase'), findsOneWidget);
+    expect(find.text('Widgets'), findsOneWidget);
+    expect(find.text('Forms & Buttons'), findsOneWidget);
+    expect(find.text('Dialogs'), findsOneWidget);
+
+    // The first tab shows uiflow widgets.
+    expect(find.byType(AppCard), findsWidgets);
+    expect(find.byType(AppBadge), findsOneWidget);
+    expect(find.text('5'), findsOneWidget);
+  });
+
+  testWidgets('Increment Badge updates the AppBadge count', (
+    WidgetTester tester,
+  ) async {
+    await tester.pumpWidget(const MyApp());
+
+    await tester.tap(find.text('Increment Badge'));
+    await tester.pump();
+
+    expect(find.text('6'), findsOneWidget);
   });
 }
