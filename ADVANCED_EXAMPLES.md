@@ -160,7 +160,7 @@ ShimmerLoading(
 'test@example.com'.isValidEmail; // true
 
 // Truncate
-'This is a long text'.truncate(10); // 'This is a...'
+'This is a long text'.truncate(10); // 'This is a ...'
 
 // Mask sensitive data
 'john@example.com'.maskEmail(); // 'j***@example.com'
