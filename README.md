@@ -1,203 +1,103 @@
-<h1 align="center">🎨 UIFlow Components 🚀</h1>
-<p align="center">
-  <img src="https://github.com/Syf-Almjd/uiflow/blob/main/assets/logo.png?raw=true" alt="Library Logo" width="300">
-</p>
-
-
-<div align="center"> 
-
-![Pub status](https://img.shields.io/badge/STATUS-WIP-orange?style=for-the-badge&amp;color=blue)
-![GitHub license](https://img.shields.io/github/license/Syf-Almjd/uiflow?style=for-the-badge)
-![Pub version forks](https://img.shields.io/pub/v/uiflow?style=for-the-badge)
-
-[![Pub Package](https://img.shields.io/pub/v/uiflow?label=Pub&logo=dart)](https://pub.dev/packages/uiflow)
-[![Star on Github](https://img.shields.io/github/stars/Syf-almjd/uiflow.svg?style=flat&logo=github&colorB=deeppink&label=Stars)](https://github.com/Syf-Almjd/uiflow)
-[![Forks on Github](https://img.shields.io/github/forks/Syf-almjd/uiflow?style=flat&logo=github&colorB=deeppink&label=Forks&logo=github)](https://github.com/Syf-Almjd/uiflow)
-[![Contributors](https://img.shields.io/github/contributors/Syf-almjd/uiflow.svg?style=flat&logo=github&colorB=yellow&label=Contributors)](https://github.com/Syf-Almjd/uiflow)
-[![Code Size](https://img.shields.io/github/languages/code-size/Syf-almjd/uiflow?logo=github&color=blue&label=Size)](https://github.com/Syf-Almjd/uiflow)
-[![License: MIT](https://img.shields.io/github/license/Syf-almjd/uiflow?label=License&color=red&logo=Leanpub)](https://opensource.org/licenses/MIT)
-[![Platform](https://img.shields.io/badge/Platform-Android%20|%20iOS%20-blue.svg?logo=flutter)](https://pub.dev/packages/uiflow)
-
-</div>
-
+<h1 align="center">UIFlow</h1>
 
 <p align="center">
-  A collection of delightful Flutter components for building beautiful and responsive user interfaces.
+  <img src="assets/logo.png" alt="UIFlow logo" width="220">
 </p>
 
+<p align="center">
+  <b>A Flutter UI toolkit for rapid app development: themes, dialogs, animations, form validators, input formatters and extensions in one import.</b>
+</p>
 
-## ✨ Features
+<p align="center">
+  <a href="https://pub.dev/packages/uiflow"><img src="https://img.shields.io/pub/v/uiflow?logo=dart&label=pub.dev" alt="pub version"></a>
+  <a href="https://pub.dev/packages/uiflow/score"><img src="https://img.shields.io/pub/points/uiflow?logo=dart&label=pub%20points" alt="pub points"></a>
+  <img src="https://img.shields.io/badge/Flutter-%3E%3D3.22-02569B?logo=flutter&logoColor=white" alt="Flutter >=3.22">
+  <img src="https://img.shields.io/badge/Dart-%3E%3D3.4-0175C2?logo=dart&logoColor=white" alt="Dart >=3.4">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/Syf-Almjd/uiflow" alt="License"></a>
+  <img src="https://img.shields.io/github/last-commit/Syf-Almjd/uiflow" alt="Last commit">
+  <a href="https://github.com/Syf-Almjd/uiflow/stargazers"><img src="https://img.shields.io/github/stars/Syf-Almjd/uiflow?style=flat&logo=github" alt="Stars"></a>
+</p>
 
-### 🎨 Theming & Styling
-- **Pre-built Themes**: Light and dark theme support out of the box
-- **Consistent Color Palette**: Predefined colors for consistent UI
-- **Typography System**: Multiple text styles (regular, medium, bold, semi-bold)
-- **Customizable**: Easy to override with your brand colors
+---
 
-### 🧩 UI Components
-- **Smart Buttons**: Pre-styled buttons with various styles and states
-- **Loading Widgets**: Beautiful loading indicators and dialogs
-- **Toast Notifications**: Quick feedback with success, error, and info toasts
-- **Image Preview**: Advanced image viewing with network loading states
-- **Multi-Select Widget**: Elegant selection UI with single/multiple selection modes
-- **Display Widgets**: Pre-built widgets for lists, grids, and cards
-- **🆕 Badges**: Notification badges with count support
-- **🆕 Chips**: Selectable and deletable chip widgets
-- **🆕 Cards**: Pre-styled card components with elevation
-- **🆕 Avatars**: User avatars with fallback initials
-- **🆕 Dividers**: Text dividers and separators
-- **🆕 Empty States**: Beautiful empty state screens
-- **🆕 Progress Bars**: Linear progress indicators with labels
+## What it is
 
-### 🎭 Animations
-- **🆕 Slide Transitions**: From top, bottom, left, right
-- **🆕 Fade Animations**: Smooth fade in/out effects
-- **🆕 Scale Animations**: Elastic and smooth scaling
-- **🆕 Rotation Animations**: Rotation transitions
-- **🆕 Combined Animations**: Fade+Slide, Fade+Scale combos
-- **🆕 Staggered Lists**: Beautiful list entrance animations
-- **🆕 Shimmer Loading**: Skeleton loading effect
+`uiflow` is a published Flutter package ([pub.dev/packages/uiflow](https://pub.dev/packages/uiflow)) that bundles the UI building blocks most apps rewrite on every project: a light/dark theme, text styles and colors, responsive sizing helpers, dialogs, badges/chips/cards/avatars, entrance animations, a set of `FormField` validators, `TextInputFormatter`s, and handy `String` / `DateTime` / `List` / `BuildContext` / number extensions.
 
-### 📋 Forms & Validation
-- **🆕 Form Validators**: Email, password, phone, credit card, URL, username, etc.
-- **🆕 Text Formatters**: Phone, credit card, currency, date, SSN formatting
-- **🆕 Custom Validators**: Combine multiple validators
-- **🆕 Password Strength**: Configurable password requirements
+Everything is exported from a single entry point, `package:uiflow/uiflow.dart`.
 
-### 💬 Dialogs & Modals
-- **🆕 Confirmation Dialogs**: Yes/No with danger mode
-- **🆕 Info Dialogs**: Informational alerts
-- **🆕 Error Dialogs**: Error notifications
-- **🆕 Success Dialogs**: Success confirmations
-- **🆕 Input Dialogs**: Text input with validation
-- **🆕 Selection Dialogs**: Choose from list
-- **🆕 Bottom Sheets**: Modal bottom sheets
-- **🆕 Custom Dialogs**: Fully customizable
+## Features
 
-### 📐 Responsive Design
-- **Screen Aware**: Automatic responsive sizing based on screen dimensions
-- **Easy to Use**: Simple `getWidth()` and `getHeight()` functions
-- **Cross-Platform**: Works seamlessly on mobile, tablet, and desktop
+| Area | What you get |
+| --- | --- |
+| **Theming** | `getApplicationTheme()` and `getDarkApplicationTheme()`, `AppColors` palette, `AppFontSize` / `AppFontWeight`, and text-style helpers (`getRegularStyle`, `getBoldStyle`, ...) |
+| **Responsive helpers** | `getWidth`, `getHeight`, `getCube` (percent of screen), `padBox`, `DeviceType` enum |
+| **Buttons and inputs** | `textFieldA`, `buttonA`, `loadButton` (button that swaps to a loader while busy), `MultipleItemSelect` (single or multi select grid) |
+| **Dialogs** | `AppDialogs`: confirmation (with danger mode), info, error, success, text input with validator, selection, custom dialog, bottom sheet |
+| **Advanced widgets** | `AppBadge` (+ `AppBadge.count`), `AppChip`, `AppCard`, `AppAvatar`, `AppDivider`, `AppEmptyState`, `AppProgress` |
+| **Animations** | `AnimatedFadeIn`, `AnimatedSlideIn`, `AnimatedScaleIn`, `StaggeredListAnimation`, `ShimmerLoading`, plus `AppAnimations` transition builders |
+| **Forms** | `AppValidators` (email, password rules, phone, required, min/max length, numeric, URL, credit card (Luhn), date, age, username, password match, `combine`) and `AppFormatters` (phone, credit card, currency, date, expiry date, SSN, upper/lower/capitalize, digits/letters/alphanumeric only) |
+| **Extensions** | `StringExtensions`, `DateTimeExtensions`, `ListExtensions`, `BuildContextExtensions`, `IntExtensions`, `DoubleExtensions` |
+| **Misc utilities** | `showToast` (via `flutter_icon_snackbar`), `loadingAnimation`, `openUrl`, `validateForm`, `generateCode`, `assetToUint8List` |
 
-### 🛠️ Utilities & Extensions
-- **Asset Management**: Centralized asset path management
-- **Constants**: App-wide constants for consistency
-- **Enums**: Type-safe enumerations for better code quality
-- **🆕 String Extensions**: 25+ string helpers (capitalize, truncate, validate, mask, etc.)
-- **🆕 DateTime Extensions**: Time ago, formatting, date math
-- **🆕 List Extensions**: Chunking, unique, shuffle
-- **🆕 BuildContext Extensions**: Screen size, theme access, navigation shortcuts
-- **🆕 Number Extensions**: Currency formatting, ordinals
+Platforms declared in the package manifest: Android, iOS, Linux, macOS, Windows, Web.
 
-### 🚀 Developer Experience
-- **Well Documented**: Comprehensive inline documentation
-- **Type Safe**: Full null-safety support
-- **Easy Integration**: Simple import and use
-- **Minimal Dependencies**: Only essential plugins included
-- **Production Ready**: Battle-tested components
-- **35+ Components**: Extensive toolkit for rapid development
-
-## 📗 Installation
-
-Add `uiflow` to your `pubspec.yaml` file:
+## Installation
 
 ```yaml
 dependencies:
-  uiflow: ^0.3.1
+  uiflow: ^2.5.0
 ```
-
-Then run:
 
 ```bash
 flutter pub get
 ```
 
-## 🗜️ Usage
+Requires Dart `>=3.4.0 <4.0.0` and Flutter `>=3.22.0`.
 
-Import the library in your Dart file:
-
-```dart
-import 'package:uiflow/uiflow.dart';
-```
-
-You can also import with a prefix for better code organization:
-
-```dart
-import 'package:uiflow/uiflow.dart' as ui;
-```
-
-Now you can start using the various components provided by `uiflow` to enhance your Flutter app!
-
-## 🈂️ Examples
-
-### Basic Usage
+## Quick start
 
 ```dart
 import 'package:flutter/material.dart';
 import 'package:uiflow/uiflow.dart';
 
-void main() {
-  runApp(const MyApp());
-}
+void main() => runApp(const MyApp());
 
 class MyApp extends StatelessWidget {
-  const MyApp({Key? key}) : super(key: key);
+  const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'UIFlow Demo',
-      theme: getApplicationTheme(), // Use UIFlow theme
-      darkTheme: getDarkApplicationTheme(), // Dark theme support
-      home: const MyHomePage(),
+      theme: getApplicationTheme(),
+      darkTheme: getDarkApplicationTheme(),
+      home: const HomePage(),
     );
   }
 }
 
-class MyHomePage extends StatelessWidget {
-  const MyHomePage({Key? key}) : super(key: key);
+class HomePage extends StatelessWidget {
+  const HomePage({super.key});
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: Text(
-          'UIFlow Components',
-          style: getBoldStyle(color: AppColors.white),
-        ),
-      ),
-      body: Padding(
-        padding: const EdgeInsets.all(16.0),
+      body: Center(
         child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
+          mainAxisSize: MainAxisSize.min,
           children: [
-            // Using text styles
             Text(
-              'Welcome to UIFlow!',
+              'Welcome',
               style: getBoldStyle(
-                color: AppColors.primaryColor,
-                fontSize: AppFontSize.s24,
+                color: AppColors.darkColor,
+                fontSize: AppFontSize.s20,
               ),
             ),
-            const SizedBox(height: 20),
-            
-            // Using responsive design
-            Text(
-              'Responsive Width: ${getWidth(50, context)}',
-              style: getRegularStyle(),
-            ),
-            const SizedBox(height: 20),
-            
-            // Using buttons
-            getButton(
-              text: 'Primary Button',
-              onPressed: () {
-                showToast(
-                  msg: 'Button clicked!',
-                  toastType: ToastType.success,
-                );
-              },
-              context: context,
+            SizedBox(height: getHeight(3, context)),
+            AppBadge.count(count: 5),
+            AppEmptyState(
+              icon: Icons.inbox,
+              title: 'Nothing here yet',
             ),
           ],
         ),
@@ -207,225 +107,153 @@ class MyHomePage extends StatelessWidget {
 }
 ```
 
-### Using Multiple Item Selection
+### Forms: validators and formatters
 
 ```dart
-MultipleItemSelect(
-  name: ['Option 1', 'Option 2', 'Option 3', 'Option 4'],
-  multiSelection: true,
-  primaryColor: AppColors.primaryColor,
-  secondaryColor: AppColors.grey,
-  itemPerRow: 2,
-  onTap: (selectedItem) {
-    print('Selected: $selectedItem');
-  },
-)
+TextFormField(
+  validator: AppValidators.email,
+  decoration: const InputDecoration(labelText: 'Email'),
+);
+
+TextFormField(
+  validator: AppValidators.combine([
+    (v) => AppValidators.required(v, fieldName: 'Username'),
+    (v) => AppValidators.minLength(v, 3, fieldName: 'Username'),
+    AppValidators.username,
+  ]),
+);
+
+TextField(
+  inputFormatters: [AppFormatters.creditCard()],
+  keyboardType: TextInputType.number,
+);
 ```
 
-### Using Loading Widgets
+### Dialogs
 
 ```dart
-// Show loading indicator
-showLoadingDialog(context);
-
-// After async operation
-Navigator.pop(context);
+final confirmed = await AppDialogs.showConfirmation(
+  context,
+  title: 'Delete item?',
+  message: 'This cannot be undone.',
+  isDangerous: true,
+);
 ```
 
-### Responsive Design
+### Extensions
 
 ```dart
-Container(
-  width: getWidth(80, context), // 80% of screen width
-  height: getHeight(30, context), // 30% of screen height
-  child: YourWidget(),
-)
+'hello world'.capitalizeWords();   // Hello World
+DateTime.now().timeAgo;            // "just now"
+1234.5.toCurrency();               // "$1,234.50"
+context.screenWidth;               // BuildContext extension
 ```
 
-## 📚 API Reference
+More recipes (validation, animations, dialogs, advanced widgets) are in [ADVANCED_EXAMPLES.md](ADVANCED_EXAMPLES.md). A runnable showcase app lives in [`example/`](example/).
 
-### Theming
+## API overview
 
-#### `getApplicationTheme()`
-Returns the light theme for your application.
+| Symbol | Kind | Purpose |
+| --- | --- | --- |
+| `getApplicationTheme()` / `getDarkApplicationTheme()` | function | Ready-made light and dark `ThemeData` |
+| `getRegularStyle`, `getLightStyle`, `getMediumStyle`, `getSemiBoldStyle`, `getBoldStyle` | function | `TextStyle` with a required `color` and optional `fontSize` |
+| `AppColors`, `AppFontSize`, `AppFontWeight`, `AppSize`, `AppPadding`, `AppMargin` | constants | Design tokens |
+| `getWidth(percent, context)` / `getHeight(percent, context)` | function | Percent of screen size as `double` |
+| `loadButton(...)` | function | Filled button that swaps to a loading animation while `isLoading` is true |
+| `showToast(text, type, context)` | function | Snackbar with icon (`SnackBarType` from `flutter_icon_snackbar`) |
+| `AppDialogs.showConfirmation / showInfo / showError / showSuccess / showInput / showCustom / showBottomSheet` | static methods | Dialog helpers |
+| `AppValidators.*` | static methods | `String? Function(String?)` validators for `FormField` |
+| `AppFormatters.*` | static methods | `TextInputFormatter` factories |
+| `MultipleItemSelect` | widget | Selectable item grid (`name`, `multiSelection`, `itemPerRow`, `onTap`) |
+| `AnimatedFadeIn`, `AnimatedSlideIn`, `AnimatedScaleIn`, `StaggeredListAnimation`, `ShimmerLoading` | widgets | Entrance and loading animations |
 
-```dart
-MaterialApp(
-  theme: getApplicationTheme(),
-)
+Full API reference is generated on [pub.dev](https://pub.dev/documentation/uiflow/latest/).
+
+## Architecture
+
+The package is a single barrel library (`lib/uiflow.dart`) that re-exports the `components` (widgets), `config/themes` (theme manager) and `config/utils` (managers and styles) layers. A small federated-plugin shell (`uiflow_platform_interface`, `uiflow_method_channel`, `uiflow_web`) provides a `getPlatformVersion()` channel.
+
+```mermaid
+flowchart TD
+    App["Your Flutter app"] -->|"import package:uiflow/uiflow.dart"| Barrel["lib/uiflow.dart (barrel exports)"]
+
+    subgraph Components["lib/src/components"]
+        Widgets["Buttons, inputs, MultipleItemSelect"]
+        Adv["AppBadge, AppChip, AppCard, AppAvatar, AppProgress"]
+        Anim["Animations and ShimmerLoading"]
+        Dlg["AppDialogs"]
+        Resp["Responsive helpers"]
+    end
+
+    subgraph Config["lib/src/config"]
+        Theme["themes: ThemeData light and dark"]
+        Styles["styles: AppColors, fonts, text styles"]
+        Managers["managers: validators, formatters, extensions, constants"]
+    end
+
+    Barrel --> Components
+    Barrel --> Config
+    Barrel --> Platform["uiflow_platform_interface"]
+    Platform --> MC["MethodChannel (native)"]
+    Platform --> Web["uiflow_web"]
+    Components --> Styles
+    Theme --> Styles
 ```
 
-#### `getDarkApplicationTheme()`
-Returns the dark theme for your application.
+### Project structure
 
-```dart
-MaterialApp(
-  darkTheme: getDarkApplicationTheme(),
-)
+```text
+uiflow/
+├── lib/
+│   ├── uiflow.dart                  # public barrel
+│   ├── uiflow_platform_interface.dart
+│   ├── uiflow_method_channel.dart
+│   ├── uiflow_web.dart
+│   └── src/
+│       ├── components/              # widgets, dialogs, animations, responsive helpers
+│       └── config/
+│           ├── themes/              # theme_manager.dart
+│           └── utils/
+│               ├── managers/        # validators, formatters, extensions, constants, enums
+│               └── styles/          # colors, fonts, text styles
+├── example/                         # showcase app
+├── test/                            # unit tests
+├── assets/                          # package assets (logo)
+├── ADVANCED_EXAMPLES.md
+└── CHANGELOG.md
 ```
 
-### Text Styles
+## Tech stack
 
-All text style functions accept optional `color` and `fontSize` parameters.
+| Layer | Technology |
+| --- | --- |
+| Language / framework | Dart, Flutter (plugin package) |
+| Dependencies | `url_launcher`, `loading_animation_widget`, `flutter_icon_snackbar`, `google_fonts`, `hexcolor`, `web` |
+| Tooling | `flutter_lints`, `flutter_test`, `integration_test` |
 
-```dart
-// Available text styles
-getRegularStyle({Color? color, double? fontSize})
-getMediumStyle({Color? color, double? fontSize})
-getSemiBoldStyle({Color? color, double? fontSize})
-getBoldStyle({Color? color, double? fontSize})
-getLightStyle({Color? color, double? fontSize})
+## Development
+
+```bash
+git clone https://github.com/Syf-Almjd/uiflow.git
+cd uiflow
+flutter pub get
+flutter test          # package tests
+cd example && flutter run
 ```
 
-### Buttons
+## Status
 
-#### `getButton()`
-Creates a customizable button with various styles.
+Published and versioned on pub.dev (current: 2.5.0, see [CHANGELOG.md](CHANGELOG.md)). Some defaults (for example certain constants and asset paths in `AppConstants` / `AppAssets`) come from the app this toolkit was extracted from and are meant to be overridden or ignored in your own app.
 
-```dart
-getButton(
-  text: 'Click Me',
-  onPressed: () {},
-  context: context,
-  backgroundColor: AppColors.primaryColor, // optional
-  textColor: AppColors.white, // optional
-  width: double.infinity, // optional
-)
-```
+## Contributing
 
-### Responsive Design
+Issues and pull requests are welcome via [GitHub Issues](https://github.com/Syf-Almjd/uiflow/issues). Fork, create a branch, run `flutter analyze` and `flutter test`, then open a pull request.
 
-```dart
-// Get responsive width (percentage of screen width)
-double width = getWidth(50, context); // 50% of screen width
+## License
 
-// Get responsive height (percentage of screen height)
-double height = getHeight(30, context); // 30% of screen height
-```
+Apache License 2.0. See [LICENSE](LICENSE).
 
-### Toast Notifications
+## Author
 
-```dart
-showToast(
-  msg: 'Your message here',
-  toastType: ToastType.success, // or ToastType.error, ToastType.info
-)
-```
-
-### Loading Dialogs
-
-```dart
-// Show loading dialog
-showLoadingDialog(context);
-
-// Dismiss loading dialog
-Navigator.pop(context);
-```
-
-### Colors
-
-Access predefined colors from `AppColors`:
-
-```dart
-AppColors.primaryColor
-AppColors.darkColor
-AppColors.white
-AppColors.grey
-AppColors.greyDark
-AppColors.greenColor
-AppColors.redColor
-AppColors.lowPriority
-```
-
-### Font Sizes
-
-Access consistent font sizes from `AppFontSize`:
-
-```dart
-AppFontSize.s12
-AppFontSize.s14
-AppFontSize.s16
-AppFontSize.s18
-AppFontSize.s20
-AppFontSize.s24
-// and more...
-```
-
-
-
-Explore detailed documentation and examples by visiting the [official documentation](https://pub.dev/packages/uiflow/example). Whether you're a beginner or an experienced developer, this resource provides valuable insights into effectively using UIFlow Components.
-
-### Features:
-
-- **Comprehensive Examples:** Dive into a rich collection of examples showcasing various use cases and implementation scenarios.
-- **Integration Guides:** Find step-by-step guides and best practices for seamless integration of UIFlow Components into your Flutter projects.
-
-
-## 🤙 Contributing
-
-We actively encourage and appreciate contributions from the community! To get started, please read our [Contribution Guide](https://github.com/Syf-Almjd/uiflow/issues). This guide outlines the process of contributing, coding standards, and how to submit pull requests. Your input is valuable in enhancing and expanding UIFlow Components.
-
-### How to Contribute:
-
-1. **Fork the Repository:** Start by forking the repository to your GitHub account.
-2. **Create a Branch:** Create a new branch for your contribution to keep your changes isolated.
-3. **Make Changes:** Implement your improvements or fixes, following the guidelines in the Contribution Guide.
-4. **Submit a Pull Request:** Once your changes are ready, submit a pull request, and we'll review it promptly.
-
-
-## 💳 License
-
-This project is licensed under the MIT License, a widely recognized open-source license that promotes flexibility and collaboration. The MIT License allows you the freedom to use, modify, and distribute UIFlow Components in your projects, both personal and commercial.
-
-### Key Points:
-
-- **Permissions:** You are granted extensive permissions under the MIT License, including the right to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the software.
-
-- **Attribution:** While not required, it is appreciated if you include the original copyright notice and the disclaimer when you redistribute the software or substantial portions of it.
-
-### Full Details:
-
-For full details and legal terms, please refer to the [LICENSE](LICENSE) file included with this project. It's important to review the license to understand your rights and responsibilities.
-
-Feel confident incorporating UIFlow Components into your projects, knowing that you have the freedom and flexibility to adapt and share the software according to your needs.
-
-## 🛎️ Connect with SaifAlmajd
-<h3 align="center">SaifAlmajd - Passionate of Full Stack Mobile/Web Development</h3>
-<p align="center"> <a href="https://instagram.com/saif_almajd" target="blank"><img src="https://img.shields.io/twitter/follow/SaifAlmajd?logo=instagram&style=for-the-badge" alt="saif_almajd" /></a> <a href="https://github.com/Syf-Almjd" target="blank"><img src="https://img.shields.io/twitter/follow/Syf-Almjd?logo=github&style=for-the-badge" alt="saif_almajd" /></a> <a href="https://www.linkedin.com/in/saif-almajd/" target="blank"><img src="https://img.shields.io/twitter/follow/SaifAlmajd?logo=linkedin&style=for-the-badge" alt="saif_almajd" /></a> <a href="https://twitter.com/hsaifalmajd" target="blank"><img src="https://img.shields.io/twitter/follow/hsaifalmajd?logo=twitter&style=for-the-badge" alt="hsaifalmajd" /></a>
-<a href="https://pub.dev/publishers/saifalmajd.blogspot.com/packages" target="blank"><img src="https://img.shields.io/twitter/follow/saifalmajd?logo=dart&style=for-the-badge" alt="saifalmajd" /></a>
-</p>
-
-
-
-
-<!-- Stay connected with us through the following channels: -->
-<!-- 
-- **Github:** Follow us on Github at [@Syf-Almjd](https://github.com/Syf-Almjd) for updates and announcements.
-- **Developer Portfolio:** Connect with the developer, SaifAlmajd, via their portfolio at [SaifAlmajd](https://saifalmajd.web.app/). -->
-
-
-<!-- <h3 align="center">Connect with Me:</h3> -->
-<p align="center">
-<!-- <a href="https://dev.to/https://dev.to/saifalmajd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="https://dev.to/saifalmajd" height="30" width="40" /></a> -->
-<a href="https://twitter.com/hsaifalmajd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="hsaifalmajd" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/saif-almajd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="saif-almajd" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/19370215" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="19370215" height="30" width="40" /></a>
-<a href="https://instagram.com/saif_almajd/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="saif_almajd/" height="30" width="40" /></a>
-<a href="https://dribbble.com/saifalmajd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="saifalmajd" height="30" width="40" /></a>
-<a href="https://hashnode.com/@saifalmajd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg" alt="@saifalmajd" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/syfalm4h6f" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="syfalm4h6f" height="30" width="40" /></a>
-<a href="/https://github.com/syf-almjd.atom" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/rss.svg" alt="https://github.com/syf-almjd.atom" height="30" width="40" /></a>
-</p>
-
-
-<p align="center">Happy Flutter Coding! 🚀✨</p>
-
-## 🔥 Support FF_Components Dev.
-
-<p align="center"> <a href="https://www.buymeacoffee.com/saifalmajdalmassri"> <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://www.buymeacoffee.com/saifalmajdalmassri" /></a><a href="https://ko-fi.com/saifalmajdalmassri"> &nbsp; <img src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="https://ko-fi.com/saifalmajdalmassri" 
-
-<p align="center">Happy Flutter Coding! 🚀✨</p>
-
-
-/></a></p><br><br>
-
+**Saif Almajd** - full-stack, Flutter and AI engineer.
+[GitHub](https://github.com/Syf-Almjd) | [LinkedIn](https://www.linkedin.com/in/saif-almajd/) | [pub.dev publisher](https://pub.dev/publishers/saifalmajd.blogspot.com/packages)
