@@ -1,24 +1,8 @@
-<h1 align="center">UIFlow</h1>
+# UIFlow
 
-<p align="center">
-  <img src="assets/logo.png" alt="UIFlow logo" width="220">
-</p>
+A Flutter UI toolkit for rapid app development: themes, dialogs, animations, form validators, input formatters and extensions in one import.
 
-<p align="center">
-  <b>A Flutter UI toolkit for rapid app development: themes, dialogs, animations, form validators, input formatters and extensions in one import.</b>
-</p>
-
-<p align="center">
-  <a href="https://pub.dev/packages/uiflow"><img src="https://img.shields.io/pub/v/uiflow?logo=dart&label=pub.dev" alt="pub version"></a>
-  <a href="https://pub.dev/packages/uiflow/score"><img src="https://img.shields.io/pub/points/uiflow?logo=dart&label=pub%20points" alt="pub points"></a>
-  <img src="https://img.shields.io/badge/Flutter-%3E%3D3.22-02569B?logo=flutter&logoColor=white" alt="Flutter >=3.22">
-  <img src="https://img.shields.io/badge/Dart-%3E%3D3.4-0175C2?logo=dart&logoColor=white" alt="Dart >=3.4">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/Syf-Almjd/uiflow" alt="License"></a>
-  <img src="https://img.shields.io/github/last-commit/Syf-Almjd/uiflow" alt="Last commit">
-  <a href="https://github.com/Syf-Almjd/uiflow/stargazers"><img src="https://img.shields.io/github/stars/Syf-Almjd/uiflow?style=flat&logo=github" alt="Stars"></a>
-</p>
-
----
+[![](https://img.shields.io/pub/v/uiflow?logo=dart&label=pub.dev)](https://pub.dev/packages/uiflow)
 
 ## What it is
 
@@ -253,12 +237,11 @@ Issues and pull requests are welcome via [GitHub Issues](https://github.com/Syf-
 
 Apache License 2.0. See [LICENSE](LICENSE).
 
-## More projects
+## Other things I've built
 
-- [Ravel](https://github.com/Syf-Almjd/Ravel): zero-trust security gateway for LLM agents
-- [agentic-clean-coded](https://github.com/Syf-Almjd/agentic-clean-coded): template where people and AI agents ship together
-- [flutter_clean_coded](https://github.com/Syf-Almjd/flutter_clean_coded): feature-first Clean Architecture starter
-- [dart_secure](https://github.com/Syf-Almjd/dart_secure): Flutter security toolkit on pub.dev
+- [Ravel](https://github.com/Syf-Almjd/Ravel), checks LLM prompts and answers
+- [fde-agent-kit](https://github.com/Syf-Almjd/fde-agent-kit), evals and failure rehearsal for agents
+- [webhook-relay](https://github.com/Syf-Almjd/webhook-relay), SSRF-safe webhook delivery, Spring Boot
 
 ## Author
 
